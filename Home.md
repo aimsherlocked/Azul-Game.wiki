@@ -4,7 +4,7 @@
 
 The objective of this project is to construct an autonomous agent capable of participating and competing within an Azul tournament game. 
 
-With exhaustive analysis of the Azul game rules and coupled with an in-depth examination of potential strategies, it has informed our decision to utilize specific search algorithms for the implementation of autonomous agents. Specifically, we have selected the Breadth-First Search (BFS), A* (A-Star), and Monte-Carlo Tree Search (MCTS) algorithms for the implementation of this project. And the final agent which has the better performance we selected is MCTS. 
+With exhaustive analysis of the Azul game rules and coupled with an in-depth examination of potential strategies, it has informed our decision to utilize specific search algorithms for the implementation of autonomous agents. Specifically, we have selected the Breadth-First Search (BFS), A* (A-Star), and Monte-Carlo Tree Search (MCTS) algorithms for the implementation of this project. And the final agent which has the best performance we selected is MCTS. 
 
 These distinct search algorithms have been identified as particularly conducive to the requirements and constraints of the Azul game, and are anticipated to optimize the competitive performance of the autonomous agent in the tournament context.
 
