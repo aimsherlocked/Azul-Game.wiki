@@ -1,7 +1,5 @@
 # UoM COMP90054 Azul Game
 
-This Wiki can be used as external documentation to the project.
-
 1. [Home and Introduction]()
 
 The objective of this project is to construct an autonomous agent capable of participating and competing within an Azul tournament game. 
