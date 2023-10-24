@@ -1,4 +1,4 @@
-# UoM COMP90054 Contest Project
+# UoM COMP90054 Azul Game
 
 This Wiki can be used as external documentation to the project.
 
@@ -35,6 +35,6 @@ In this Wiki, we are going to discuss the implementation process briefly as foll
 
 ## Team Members
 
-* Dongning Li - dongningl@student.unimelb.edu.au - 1411545
-* Ruochen Chen - ruochenc@student.unimelb.edu.au - 1067897
-* Xianlong Li - xianlong1@student.unimelb.edu.au - 1398980
+* Dongning Li
+* Ruochen Chen
+* Xianlong Li
